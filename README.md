@@ -2,7 +2,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:040711,50:0f172a,100:0284c7&height=200&section=header&text=Md%20Jahidul%20Islam%20Shihab&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Final-Year%20CSE%20Undergraduate%20%40%20BUBT%20%E2%80%A2%20Dhaka%2C%20Bangladesh&descAlignY=63&descSize=15" width="100%" />
 
 <a href="https://jahidulsh.github.io">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Computer+Vision+%26+Deep+Learning+Researcher;Privacy-Preserving+Federated+Learning+Explorer;Blockchain+(Solidity)+%26+Full-Stack+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Computer+Vision+%26+Machine+Learning+Developer;Blockchain+(Solidity)+Smart+Contract+Builder;Full-Stack+Web+%26+Flutter+Engineer" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -14,11 +14,10 @@
 
 ---
 
-### 🔬 Capstone & Research Focus
+### 🔬 Capstone & Research Projects
 
 - 🏆 **[BMRev: Body Movement Recognition & Evaluation Framework](https://github.com/Jahidulsh/bmrev-capstone-framework)** *(Final-Year Capstone)* — Markerless single-camera pose evaluation combining **OpenCV**, **YOLOv11-Pose**, and **MediaPipe (33 landmarks)** for real-time joint-angle analysis and posture feedback.
 - 🛡️ **[Malware-Image Packing Sensitivity](https://github.com/Jahidulsh/malware-image-packing-sensitivity)** *(Completed)* — Cross-architecture deep learning benchmark measuring how binary packing degrades malware-image classifiers.
-- 🧠 **Ongoing Research:** Privacy-preserving **Federated Learning** (non-IID aggregation) and **Deep Learning** architecture robustness.
 
 ---
 
