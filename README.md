@@ -1,29 +1,62 @@
-﻿# Hi, I'm Md Jahidul Islam Shihab 👋
+﻿<div align="center">
 
-🎓 **BSc in Computer Science & Engineering** at Bangladesh University of Business & Technology (BUBT)  
-💻 Focused on **Python, Blockchain (Solidity), Computer Networking, and Full-Stack Web Development**  
-📍 Mirpur, Dhaka, Bangladesh  
+# Hi, I'm Md Jahidul Islam Shihab 👋
+
+**CSE Undergraduate at BUBT | Python, Blockchain (Solidity), Machine Learning & Full-Stack Developer**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jahidulislamshihab)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shihab2004s@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jahidulsh)
+
+</div>
 
 ---
 
-### 🛠️ Tech Stack & Tools
-- **Languages:** Python, Solidity, C/C++, JavaScript, HTML, CSS, SQL
-- **Frameworks & Libraries:** Flask, SQLite, ethers.js, ReportLab
-- **Blockchain & Security:** Smart Contracts (Solidity 0.8.x), Ethereum, Remix IDE, Network Security
-- **Tools & Platforms:** Git, GitHub, Linux, LaTeX
+### 👨‍💻 About Me
+- 🎓 Pursuing a **B.Sc. in Computer Science & Engineering** at **Bangladesh University of Business and Technology (BUBT)**
+- 🔬 Working on **Blockchain Smart Contracts (Solidity)**, **Machine Learning / Cybersecurity Research**, and **Full-Stack Web & Mobile Apps**
+- 📍 Based in **Dhaka, Bangladesh**
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+
+**Frameworks & Tools**  
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
 ### 🚀 Featured Projects
-- **[Fake Product Detector (Blockchain)](https://github.com/Jahidulsh/fake-product-detector-blockchain)** — Decentralized anti-counterfeit system built with Solidity smart contracts, clone-attack simulations, gas/latency benchmarks, and a full LaTeX research report.
-- **[QR Attendance & Certificate System](https://github.com/Jahidulsh/qr-attendance-certificate-system)** — Full-stack Python & Flask web platform for QR-based student attendance tracking, teacher quizzes, and automated PDF certificate generation.
-- **[Smart-Task](https://github.com/Jahidulsh/Smart-Task)** — Python-based web application for managing daily tasks, priorities, and productivity workflows.
-- **[Super-Market-System](https://github.com/Jahidulsh/Super-Market-System)** — Retail inventory, billing, and sales management system.
-- **[The Game Hive](https://github.com/Jahidulsh/the-game-hive)** — Interactive gaming hub software development project.
-- **[Gobuddy](https://github.com/Jahidulsh/Gobuddy)** — Collaborative Python utility application.
+
+| Project | Domain | Description |
+| :--- | :--- | :--- |
+| **[Fake Product Detector](https://github.com/Jahidulsh/fake-product-detector-blockchain)** | Blockchain / Solidity | Decentralized anti-counterfeit system with Solidity smart contracts, clone-attack simulations, gas/latency benchmarks, and LaTeX research report. |
+| **[Malware-Image Packing Sensitivity](https://github.com/Jahidulsh/malware-image-packing-sensitivity)** | ML / Cybersecurity | Cross-architecture deep learning evaluation of how binary packing impacts malware-image classifiers, complete with research paper and code. |
+| **[QR Attendance & Certificate System](https://github.com/Jahidulsh/qr-attendance-certificate-system)** | Full-Stack Python | Flask web platform for real-time QR student attendance, teacher quizzes, and automated PDF certificate generation. |
+| **[GoBuddy](https://github.com/Jahidulsh/Gobuddy)** | Flutter & Python | Cross-platform mobile application with a Python backend and Firebase integration. |
+| **[SmartBill (SuperMarket System)](https://github.com/Jahidulsh/Super-Market-System)** | Java OOP | Console-based retail billing, dynamic customer discounts, and persistent file-based inventory management. |
+| **[The Game Hive](https://github.com/Jahidulsh/the-game-hive)** | Python Desktop | Multi-game desktop hub bundling 5 classic games with unified leaderboard and player statistics. |
 
 ---
 
-### 📫 Connect with Me
-- **LinkedIn:** [linkedin.com/in/jahidulislamshihab](https://www.linkedin.com/in/jahidulislamshihab)
-- **Email:** shihab2004s@gmail.com
+### 📊 GitHub Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jahidulsh&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jahidulsh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
