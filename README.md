@@ -1,8 +1,8 @@
 ﻿<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:040711,50:0f172a,100:0284c7&height=200&section=header&text=Md%20Jahidul%20Islam%20Shihab&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Final-Year%20CSE%20Undergraduate%20%40%20BUBT%20%E2%80%A2%20Dhaka%2C%20Bangladesh&descAlignY=63&descSize=15" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:040711,50:0f172a,100:0284c7&height=200&section=header&text=Md%20Jahidul%20Islam%20Shihab&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Final-Year%20CSE%20(Networking%20Major)%20%40%20BUBT%20%E2%80%A2%20Dhaka%2C%20Bangladesh&descAlignY=63&descSize=15" width="100%" />
 
 <a href="https://jahidulsh.github.io">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Computer+Vision+%26+Machine+Learning+Developer;Blockchain+(Solidity)+Smart+Contract+Builder;Full-Stack+Web+%26+Flutter+Engineer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Networking+Major+%26+Cisco+Packet+Tracer+Builder;Computer+Vision+%26+Machine+Learning+Developer;Blockchain+(Solidity)+%26+Full-Stack+Engineer" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -21,10 +21,11 @@
 
 ---
 
-### 🚀 Featured Engineering Projects
+### 🚀 Featured Engineering & Networking Projects
 
 | Project | Tech Stack | Overview |
 | :--- | :--- | :--- |
+| **[Cisco Networking Lab Suite](https://github.com/Jahidulsh/Network)** | `Cisco Packet Tracer` `Routing` `ACLs` | Enterprise network topologies (`.pkt`) and 10 lab reports covering VLANs, subnetting, routing, and network security. |
 | **[Fake Product Detector](https://github.com/Jahidulsh/fake-product-detector-blockchain)** | `Solidity` `Python` `LaTeX` | Decentralized anti-counterfeit system with Ethereum smart contracts, clone-attack simulations, gas benchmarks, and research report. |
 | **[QR Attendance & Certificate System](https://github.com/Jahidulsh/qr-attendance-certificate-system)** | `Python` `Flask` `SQLite` | Full-stack web platform for real-time QR student attendance, interactive quizzes, and automated PDF certificate generation. |
 | **[GoBuddy (SDP-300)](https://github.com/Jahidulsh/Gobuddy)** | `Flutter` `Python` `Firebase` | Cross-platform mobile application backed by a Python backend and Firebase real-time services. |
