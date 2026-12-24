@@ -8,6 +8,7 @@
 <br/><br/>
 
 <a href="https://jahidulsh.github.io"><img src="https://img.shields.io/badge/Live_3D_Portfolio-38bdf8?style=for-the-badge&logo=vercel&logoColor=040711" alt="Live 3D Portfolio" /></a>
+<a href="https://jahidulsh.github.io/cv.pdf"><img src="https://img.shields.io/badge/Download_CV_(PDF)-10B981?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download CV" /></a>
 <a href="https://www.linkedin.com/in/jahidulislamshihab"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:shihab2004s@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
@@ -48,5 +49,6 @@
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jahidulsh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jahidulsh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
 </div>
+
 
 
