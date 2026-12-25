@@ -18,7 +18,7 @@
 ### 🔬 Capstone & Research Projects
 
 - 🏆 **[BMRev: Body Movement Recognition & Evaluation Framework](https://github.com/Jahidulsh/bmrev-capstone-framework)** *(Final-Year Capstone)* — Markerless single-camera pose evaluation combining **OpenCV**, **YOLOv11-Pose**, and **MediaPipe (33 landmarks)** for real-time joint-angle analysis and posture feedback.
-- 🛡️ **[Malware-Image Packing Sensitivity](https://github.com/Jahidulsh/malware-image-packing-sensitivity)** *(Completed)* — Cross-architecture deep learning benchmark measuring how binary packing degrades malware-image classifiers.
+- 🛡️ **[Malware-Image Packing Sensitivity](https://github.com/Jahidulsh/malware-image-packing-sensitivity)** *(Completed)* — Cross-architecture deep learning benchmark evaluating how binary packing affects malware-image classifiers across datasets (with dataset-dependent performance shifts).
 
 ---
 
@@ -29,7 +29,7 @@
 | **[Cisco Networking Lab Suite](https://github.com/Jahidulsh/Network)** | `Cisco Packet Tracer` `Routing` `ACLs` | Enterprise network topologies (`.pkt`) and 10 lab reports covering VLANs, subnetting, routing, and network security. |
 | **[Fake Product Detector](https://github.com/Jahidulsh/fake-product-detector-blockchain)** | `Solidity` `Python` `LaTeX` | Decentralized anti-counterfeit system with Ethereum smart contracts, clone-attack simulations, gas benchmarks, and research report. |
 | **[AttendX (SDP-400) — QR Attendance & Certificate System](https://github.com/Jahidulsh/qr-attendance-certificate-system)** | `Python` `Flask` `SQLite` | Full-stack web platform for real-time QR student attendance, interactive quizzes, and automated PDF certificate generation. |
-| **[GoBuddy (SDP-300)](https://github.com/Jahidulsh/Gobuddy)** | `Flutter` `Python` `Firebase` | Cross-platform mobile application backed by a Python backend and Firebase real-time services. |
+| **[GoBuddy (SDP-300)](https://github.com/Jahidulsh/Gobuddy)** | `Flutter` `FastAPI` `SQLite` | Cross-platform mobile application backed by a FastAPI REST backend and SQLite database. |
 | **[The Game Hive (SDP-200)](https://github.com/Jahidulsh/the-game-hive)** | `Python` `JSON` | Multi-game desktop hub bundling 5 classic games with unified leaderboards and player statistics. |
 | **[SmartBill](https://github.com/Jahidulsh/Super-Market-System)** | `Java` `OOP` | Object-oriented supermarket billing, dynamic customer discounts, and persistent file-based inventory management. |
 
@@ -49,6 +49,7 @@
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jahidulsh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jahidulsh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
 </div>
+
 
 
 
