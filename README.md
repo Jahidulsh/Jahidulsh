@@ -38,7 +38,7 @@
 ### 🛠️ Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,solidity,java,js,dart,flutter,flask,firebase,sqlite,opencv,pytorch,latex,git,linux&theme=dark" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python,solidity,java,js,dart,flutter,flask,firebase,sqlite,opencv,pytorch,latex,git,linux&theme=dark" alt="Tech Stack" />
 </div>
 
 ---
@@ -49,6 +49,7 @@
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jahidulsh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jahidulsh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
 </div>
+
 
 
 
