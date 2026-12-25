@@ -28,6 +28,6 @@ Judges body movement with one ordinary camera and 33 body landmarks. Final-year 
 ## Skills
 
 **Programming:** C, C++, Python, Java, JavaScript, Solidity, Dart, SQL  
-**Databases, web and mobile:** MySQL, SQLite, Flask, FastAPI, Flutter, Firebase
+**Databases, web and mobile:** MySQL, SQLite, Flask, FastAPI, Flutter, Firebase  
 **Networking:** Cisco Packet Tracer, VLSM, VLANs, RIP, OSPF, EIGRP, ACLs, NAT, DHCP, DNS  
 **Machine learning:** scikit-learn, OpenCV, YOLOv11-Pose, MediaPipe, Google Colab, Kaggle datasets
