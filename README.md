@@ -1,33 +1,43 @@
-# Md. Jahidul Islam Shihab
+<a href="https://jahidulsh.github.io"><picture><source media="(max-width: 600px)" srcset="pictures/network-small.svg"><img src="pictures/network.svg" alt="Md. Jahidul Islam Shihab. A network switch with eight ports. A cable runs from each port to a project: network labs, AttendX, GoBuddy, Fake Product Detector, Smart-Task, The Game Hive, malware study and BMRev." width="100%"></picture></a>
 
-Final-year Computer Science student at BUBT in Dhaka, majoring in computer networking. I build web and mobile apps with their databases, and I have co-written a study on spotting malware with deep learning.
+I work in Computer Science and Engineering, with a major in Computer Networking. I configure networks, develop web and mobile apps with their databases, and take part in research on computer vision and malware detection.
 
-I am looking for a software, database or network role, and I am also interested in M.Sc. study.
+I am open to engineering jobs and internships in networking, software, databases and IT, and to M.Sc. study.
 
-[Portfolio](https://jahidulsh.github.io) &nbsp; [CV](https://jahidulsh.github.io/cv.pdf) &nbsp; [LinkedIn](https://www.linkedin.com/in/jahidulislamshihab) &nbsp; [shihab2004s@gmail.com](mailto:shihab2004s@gmail.com)
+**[Portfolio](https://jahidulsh.github.io)** &nbsp;·&nbsp; **[CV](https://jahidulsh.github.io/cv.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/jahidulislamshihab)** &nbsp;·&nbsp; **[Email](mailto:shihab2004s@gmail.com)**
 
 ## Projects
 
-| Project | What it is | My part |
-| :-- | :-- | :-- |
-| [GoBuddy](https://github.com/Jahidulsh/Gobuddy) | AI travel assistant app in Flutter and FastAPI | Frontend, backend and database |
-| [Smart-Task](https://github.com/Jahidulsh/Smart-Task) | Task manager with reminders, in Flask and MySQL | Frontend, backend and database |
-| [AttendX](https://github.com/Jahidulsh/qr-attendance-certificate-system) | Attendance by QR code, quizzes and certificates | Database |
-| [The Game Hive](https://github.com/Jahidulsh/the-game-hive) | Five desktop games in Pygame | Games and database |
-| [Cisco networking labs](https://github.com/Jahidulsh/Network) | Ten Packet Tracer labs: static routing, RIP, OSPF, NAT, DHCP and DNS | Course work |
-| [Fake Product Detector](https://github.com/Jahidulsh/fake-product-detector-blockchain) | Checks products by QR code on Ethereum; 20 of 20 contract tests pass | First-listed author, team of 4 |
+These are team projects unless marked otherwise. The last column shows what I did.
+
+| Project | What it does | Built with | My part |
+| :-- | :-- | :-- | :-- |
+| [**Networking labs**](https://github.com/Jahidulsh/Network) | Routing, addressing, NAT, DHCP and DNS | Cisco Packet Tracer | Course work |
+| [**GoBuddy**](https://github.com/Jahidulsh/Gobuddy) | Travel app with trip planning, budgets and an AI chat | Flutter, FastAPI, SQLite | Frontend, backend and database |
+| [**AttendX**](https://github.com/Jahidulsh/qr-attendance-certificate-system) | QR check-in, certificates, and quizzes made from lecture files | Flask, SQLite | Database |
+| [**Fake Product Detector**](https://github.com/Jahidulsh/fake-product-detector-blockchain) | Checks if a product is genuine by QR code | Solidity, Ethereum, JavaScript | Smart contracts and deployment |
+| [**Smart-Task**](https://github.com/Jahidulsh/Smart-Task) | Task manager with an admin dashboard | Flask, MySQL, JavaScript | Frontend, backend and database |
+| [**The Game Hive**](https://github.com/Jahidulsh/the-game-hive) | Five desktop games with shared leaderboards | Pygame, MySQL | Games and database |
+
+## How the apps are built
+
+<picture><source media="(max-width: 600px)" srcset="pictures/paths-small.svg"><img src="pictures/paths.svg" alt="How four projects are built, from the screen to the server to the database: GoBuddy, AttendX, Smart-Task and Fake Product Detector." width="100%"></picture>
 
 ## Research
 
-**[How packing affects malware-image classifiers](https://github.com/Jahidulsh/malware-image-packing-sensitivity)**  
-Five model configurations compared on two datasets (22,190 images). ResNet-50 was the most accurate: 93.38% on MaleVis and 98.20% on Malimg. Unpublished manuscript, team of 3.
+**[Packing sensitivity in malware-image classifiers](https://github.com/Jahidulsh/malware-image-packing-sensitivity)**, co-author in a team of 3, unpublished manuscript.
+Compares five model configurations on 22,190 images. ResNet-50 was the most accurate, with 98.20% on Malimg and 93.38% on MaleVis.
 
-**[BMRev](https://github.com/Jahidulsh/bmrev-capstone-framework)**  
-Judges body movement with one ordinary camera and 33 body landmarks. Final-year capstone, team of 5.
+**[BMRev](https://github.com/Jahidulsh/bmrev-capstone-framework)**, capstone project in a team of 5.
+A framework that evaluates body movement with one ordinary camera and 33 body landmarks.
 
 ## Skills
 
-**Programming:** C, C++, Python, Java, JavaScript, Solidity, Dart, SQL  
-**Databases, web and mobile:** MySQL, SQLite, Flask, FastAPI, Flutter, Firebase  
-**Networking:** Cisco Packet Tracer, VLSM, VLANs, RIP, OSPF, EIGRP, ACLs, NAT, DHCP, DNS  
-**Machine learning:** scikit-learn, OpenCV, YOLOv11-Pose, MediaPipe, Google Colab, Kaggle datasets
+| | |
+| :-- | :-- |
+| **Networking** | Subnetting, VLSM, VLANs, static routing, RIP, OSPF, EIGRP, STP, ACLs, NAT, DHCP, DNS |
+| **Programming** | Python, Java, JavaScript, C, C++, Dart, Solidity, SQL |
+| **Web and mobile** | Flask, FastAPI, Flutter, Firebase, HTML5, CSS3 |
+| **Databases** | MySQL, SQLite, table design, keys and constraints |
+| **Machine learning** | scikit-learn, NumPy, OpenCV, YOLOv11-Pose, MediaPipe |
+| **Tools** | Git, GitHub, Linux, LaTeX, Jupyter Notebook, Cisco Packet Tracer, Remix IDE |
