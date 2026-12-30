@@ -1,4 +1,4 @@
-<a href="https://jahidulsh.github.io"><picture><source media="(max-width: 600px)" srcset="pictures/network-small.svg"><img src="pictures/network.svg" alt="Md. Jahidul Islam Shihab. A network switch with eight ports. A cable runs from each port to a project: network labs, AttendX, GoBuddy, Fake Product Detector, Smart-Task, The Game Hive, malware study and BMRev." width="100%"></picture></a>
+<a href="https://jahidulsh.github.io"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="pictures/desk-small-dark.webp"><source media="(prefers-color-scheme: dark)" srcset="pictures/desk-dark.webp"><source media="(max-width: 600px)" srcset="pictures/desk-small-light.webp"><img src="pictures/desk-light.webp" alt="Md. Jahidul Islam Shihab. A 3D desk with a monitor, network switch, phone, notebook, game console and other things. Each one stands for a project." width="100%"></picture></a>
 
 I work in Computer Science and Engineering, with a major in Computer Networking. I configure networks, develop mobile apps, web apps and games, write smart contracts, and take part in research on computer vision and malware detection.
 
@@ -8,11 +8,13 @@ I am open to engineering jobs and internships in networking, software developmen
 
 ## What I work on
 
-<a href="https://jahidulsh.github.io/#projects"><picture><source media="(max-width: 600px)" srcset="pictures/fields-small.svg"><img src="pictures/fields.svg" alt="Six fields with a moving drawing for each: networks, web and mobile apps, games, blockchain, computer vision and security research." width="100%"></picture></a>
+<a href="https://jahidulsh.github.io/#projects"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="pictures/fields-small-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="pictures/fields-dark.svg"><source media="(max-width: 600px)" srcset="pictures/fields-small-light.svg"><img src="pictures/fields-light.svg" alt="Six fields with a moving drawing for each: networks, web and mobile apps, games, blockchain, computer vision and security research." width="100%"></picture></a>
 
-On [my website](https://jahidulsh.github.io/#projects) every project is a jar. Click one and a small 3D scene shows how the project works.
+On [my website](https://jahidulsh.github.io/#projects) every project is a thing on a 3D desk. Click one and a small animation shows how the project works.
 
 ## Projects
+
+<a href="https://jahidulsh.github.io/#projects"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="pictures/network-small-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="pictures/network-dark.svg"><source media="(max-width: 600px)" srcset="pictures/network-small-light.svg"><img src="pictures/network-light.svg" alt="A network switch with eight ports. A cable runs from each port to a project: network labs, AttendX, GoBuddy, Fake Product Detector, Smart-Task, The Game Hive, malware study and BMRev." width="100%"></picture></a>
 
 These are team projects unless marked otherwise. The last column shows what I did.
 
