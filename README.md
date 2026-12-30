@@ -10,7 +10,7 @@ I am open to engineering jobs and internships in networking, software developmen
 
 <a href="https://jahidulsh.github.io/#projects"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="pictures/fields-small-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="pictures/fields-dark.svg"><source media="(max-width: 600px)" srcset="pictures/fields-small-light.svg"><img src="pictures/fields-light.svg" alt="Six fields with a moving drawing for each: networks, web and mobile apps, games, blockchain, computer vision and security research." width="100%"></picture></a>
 
-On [my website](https://jahidulsh.github.io/#projects) every project is a thing on a 3D desk. Click one and a small animation shows how the project works.
+On [my website](https://jahidulsh.github.io/#projects) every project is a thing on a 3D desk. Click one to try how the project works. You can play our Maze game there and test the spam model with your own message.
 
 ## Projects
 
