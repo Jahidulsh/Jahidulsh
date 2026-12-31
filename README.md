@@ -1,4 +1,4 @@
-<a href="https://jahidulsh.github.io"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="pictures/desk-small-dark.webp"><source media="(prefers-color-scheme: dark)" srcset="pictures/desk-dark.webp"><source media="(max-width: 600px)" srcset="pictures/desk-small-light.webp"><img src="pictures/desk-light.webp" alt="Md. Jahidul Islam Shihab. A 3D desk with a monitor, network switch, phone, notebook, game console and other things. Each one stands for a project." width="100%"></picture></a>
+<a href="https://jahidulsh.github.io"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 600px)" srcset="pictures/desk-small-dark.webp"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light) and (max-width: 600px)" srcset="pictures/desk-small-light.webp"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="pictures/desk-dark.webp"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="pictures/desk-light.webp"><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="pictures/me-small-dark.webp"><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="pictures/me-small-light.webp"><source media="(prefers-color-scheme: dark)" srcset="pictures/me-dark.webp"><img src="pictures/me-light.webp" alt="Md. Jahidul Islam Shihab as a 3D character. He sits at his desk and waves. The things on the desk stand for his projects." width="100%"></picture></a>
 
 I work in Computer Science and Engineering, with a major in Computer Networking. I configure networks, develop mobile apps, web apps and games, write smart contracts, and take part in research on computer vision and malware detection.
 
@@ -10,7 +10,7 @@ I am open to engineering jobs and internships in networking, software developmen
 
 <a href="https://jahidulsh.github.io/#projects"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="pictures/fields-small-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="pictures/fields-dark.svg"><source media="(max-width: 600px)" srcset="pictures/fields-small-light.svg"><img src="pictures/fields-light.svg" alt="Six fields with a moving drawing for each: networks, web and mobile apps, games, blockchain, computer vision and security research." width="100%"></picture></a>
 
-On [my website](https://jahidulsh.github.io/#projects) every project is a thing on a 3D desk. Click one and my hand uses it. You can play our Maze game there and test the spam model with your own message.
+On [my website](https://jahidulsh.github.io) I sit at this desk in 3D. You can walk around with me, and I show you each project. Click a thing and my hand uses it. You can play our Maze game there and test the spam model with your own message.
 
 ## Projects
 
